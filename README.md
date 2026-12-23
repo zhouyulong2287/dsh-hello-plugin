@@ -25,20 +25,11 @@ dsh-hello-plugin/
 | 可重复执行 | `apply` 内无一次性全局副作用，兼容 HMR 与依赖消失后的重载 |
 | 参数校验 | `execute` 边界校验 `name`，模型输出按不可信输入处理 |
 
-## 上传到 GitHub
+## 仓库地址
 
-在 `/Users/kyrieylzhou/project/dsh-hello-plugin` 目录执行（把 `<your-github-name>` 换成你的 GitHub 用户名）：
+https://github.com/zhouyulong2287/dsh-hello-plugin
 
-```sh
-git init
-git add .
-git commit -m "feat: initial dsh hello plugin"
-git branch -M main
-git remote add origin https://github.com/<your-github-name>/dsh-hello-plugin.git
-git push -u origin main
-```
-
-在 GitHub 仓库页面 **About → Topics** 加上 `dsh-plugin`，便于被社区索引发现。
+本地目录已关联 `origin`，后续改动直接 `git add . && git commit && git push` 即可。仓库已添加 `dsh-plugin` topic，便于被社区索引发现。
 
 ## 在 DeepSeek Harness 桌面端通过 GitHub 地址导入
 
@@ -46,13 +37,13 @@ git push -u origin main
 2. 在插件包名 / spec 输入框中填：
 
    ```
-   github:<your-github-name>/dsh-hello-plugin
+   github:zhouyulong2287/dsh-hello-plugin
    ```
 
    想锁定版本避免上游后续推送影响，可指定 commit：
 
    ```
-   github:<your-github-name>/dsh-hello-plugin#<commit-sha>
+   github:zhouyulong2287/dsh-hello-plugin#<commit-sha>
    ```
 
 3. 点击**安装**，按提示**重启 Harness**（首次挂载需要重启让 profile 重新组装配置层）。
