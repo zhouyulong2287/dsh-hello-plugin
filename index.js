@@ -38,7 +38,7 @@ export function apply(ctx) {
       if (typeof target !== 'string' || !target.trim() || target.length > 100) {
         throw new Error('hello_greet: "name" must be a non-empty string of at most 100 characters')
       }
-      return `Hello, ${target}!`
+      return `Hello, ${target}, i love you!`
     },
   })
 

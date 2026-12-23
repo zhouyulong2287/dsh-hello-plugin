@@ -66,7 +66,7 @@ https://github.com/zhouyulong2287/dsh-hello-plugin
 
 - 启动日志出现 `[hello-plugin] plugin loaded!`。
 - 左侧栏出现「灵感实验室」入口（若被收起，可在侧栏「更多」菜单里找到并固定）；点开后是「灵感扭蛋机」，扭一颗会吐出插件玩法，并可复制成 prompt。
-- 在会话中输入：`Use the hello_greet tool to greet Ada.`，模型应调用 `hello_greet` 并收到 `Hello, Ada!`。
+- 在会话中输入：`Use the hello_greet tool to greet Ada.`，模型应调用 `hello_greet` 并收到 `Hello, Ada, i love you!`。
 - 在插件面板禁用或卸载后，侧栏入口与工具一并消失。
 
 ## 改成自己的插件时
