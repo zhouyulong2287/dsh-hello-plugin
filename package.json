@@ -1,0 +1,26 @@
+{
+  "name": "dsh-hello-plugin",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 示例插件：注册 hello_greet 工具，演示依赖注入、工具 DSL 与可逆注册",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "cordis"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
